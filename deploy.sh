@@ -2,6 +2,7 @@
 set -e
 
 echo "🚀 Sincronizando alterações do GitHub..."
+git checkout -- .
 git pull origin main
 
 echo "📦 Atualizando pacotes PHP..."
