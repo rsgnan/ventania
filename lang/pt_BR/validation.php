@@ -14,7 +14,7 @@ return [
     'lowercase' => 'O campo :attribute deve estar em letras minúsculas.',
     'max' => [
         'numeric' => 'O campo :attribute não pode ser maior que :max.',
-        'file' => 'O arquivo em :attribute não pode ser maior que :max kilobytes (2 MB).',
+        'file' => 'O arquivo em :attribute ultrapassa o tamanho máximo permitido (8 MB).',
         'string' => 'O campo :attribute não pode ter mais de :max caracteres.',
         'array' => 'O campo :attribute não pode ter mais de :max itens.',
     ],

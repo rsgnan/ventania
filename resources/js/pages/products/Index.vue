@@ -931,7 +931,7 @@ const comboboxSimpleProducts = computed(() =>
                                 </Button>
                             </div>
                             <span class="text-[11px] text-muted-foreground">
-                                Formatos JPG, PNG ou WebP de até 2 MB.
+                                Formatos JPG, PNG ou WebP de até 8 MB.
                             </span>
                             <InputError :message="form.errors.image" />
                         </div>
